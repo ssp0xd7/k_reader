@@ -1,0 +1,26 @@
+{
+  "sentences": [
+    {"en":"Could you give me a hand?","zh":"你能帮我一下吗？","note":"give me a hand 表示帮我一下。"},
+    {"en":"I'll be there in a minute.","zh":"我马上就到。","note":"in a minute 表示很快，一会儿。"},
+    {"en":"Would you like some coffee?","zh":"你想喝点咖啡吗？","note":"Would you like 用来礼貌地询问对方想要什么。"},
+    {"en":"Let's call it a day.","zh":"我们今天就到这里吧。","note":"call it a day 表示结束今天的工作。"},
+    {"en":"I didn't catch your name.","zh":"我没听清你的名字。","note":"catch 在这里表示听清。"},
+    {"en":"Can I get back to you later?","zh":"我可以晚点再回复你吗？","note":"get back to you 表示稍后回复你。"},
+    {"en":"It depends on the weather.","zh":"这要看天气。","note":"depend on 表示取决于。"},
+    {"en":"Take your time. I'm not in a hurry.","zh":"慢慢来，我不着急。","note":"take your time 表示不用着急。"},
+    {"en":"I'm looking forward to it.","zh":"我很期待。","note":"look forward to 表示期待。"},
+    {"en":"How about we meet at six?","zh":"我们六点见面怎么样？","note":"How about 用来提出建议。"}
+  ],
+  "words": [
+    {"en":"actually","phonetic":"/ˈæktʃuəli/","pos":"副词","zh":"其实","example":"I actually live nearby.","example_zh":"其实我就住在附近。"},
+    {"en":"borrow","phonetic":"/ˈbɑroʊ/","pos":"动词","zh":"借入","example":"Can I borrow your pen?","example_zh":"我能借用你的笔吗？"},
+    {"en":"comfortable","phonetic":"/ˈkʌmftərbəl/","pos":"形容词","zh":"舒服的","example":"This chair is comfortable.","example_zh":"这把椅子很舒服。"},
+    {"en":"enough","phonetic":"/ɪˈnʌf/","pos":"形容词","zh":"足够的","example":"We have enough time.","example_zh":"我们有足够的时间。"},
+    {"en":"favorite","phonetic":"/ˈfeɪvərɪt/","pos":"形容词","zh":"最喜欢的","example":"This is my favorite song.","example_zh":"这是我最喜欢的歌。"},
+    {"en":"forget","phonetic":"/fərˈɡɛt/","pos":"动词","zh":"忘记","example":"Don't forget your keys.","example_zh":"别忘了带钥匙。"},
+    {"en":"usually","phonetic":"/ˈjuʒuəli/","pos":"副词","zh":"通常","example":"I usually walk to work.","example_zh":"我通常走路去上班。"},
+    {"en":"nearby","phonetic":"/ˌnɪrˈbaɪ/","pos":"形容词","zh":"附近的","example":"Let's try a nearby cafe.","example_zh":"我们去试试附近的一家咖啡馆吧。"},
+    {"en":"quiet","phonetic":"/ˈkwaɪət/","pos":"形容词","zh":"安静的","example":"It's quiet here in the morning.","example_zh":"早上这里很安静。"},
+    {"en":"ready","phonetic":"/ˈrɛdi/","pos":"形容词","zh":"准备好的","example":"Are you ready to go?","example_zh":"你准备好出发了吗？"}
+  ]
+}
